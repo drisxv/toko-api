@@ -3,9 +3,10 @@
 namespace App\Controllers;
 
 use CodeIgniter\RESTful\ResourceController;
+use App\Controllers\RestfulController;
 use App\Models\MProduk;
 
-class ProdukController extends ResourceController
+class ProdukController extends RestfulController
 {
     protected $format = 'json';
 
